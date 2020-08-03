@@ -6,7 +6,7 @@ Largely PEP8 driven, with a preference for NumPy docstyle.
 
 Snake case.
 
-## Import Style
+## Imports
 
 The following import order is preferred
 
