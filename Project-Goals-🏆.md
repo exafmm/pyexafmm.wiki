@@ -1,1 +1,3 @@
-Goals and Milestones
+- Non-Optimised FMM Loop []
+- Operator Caching []
+- GPU Offloading []
