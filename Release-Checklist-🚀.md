@@ -1,6 +1,8 @@
 1) Run tests
 2) Run lib build
 3) Run docs build
+4) Bump version
+5) Release
 
 
 ## Release Template
