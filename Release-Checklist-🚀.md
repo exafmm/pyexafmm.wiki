@@ -10,6 +10,8 @@
 ```
 Author: <first name> <last name>
 
+Date: DD-MM-YYYY
+
 Version: XX.XX.XX
 
 High Level Description: In this release ... <insert text>
