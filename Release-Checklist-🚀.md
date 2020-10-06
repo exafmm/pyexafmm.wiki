@@ -1,4 +1,9 @@
-# Release Template
+1) Run tests
+2) Run lib build
+3) Run docs build
+
+
+## Release Template
 
 ```
 Author: <first name> <last name>
