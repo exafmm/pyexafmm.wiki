@@ -1,3 +1,3 @@
-- Non-Optimised FMM Loop []
+- Non-Optimised FMM Loop [x]
 - Operator Caching []
 - GPU Offloading []
