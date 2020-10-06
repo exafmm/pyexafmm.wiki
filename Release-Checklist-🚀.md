@@ -2,7 +2,7 @@
 2) Run lib build
 3) Run docs build
 4) Bump version
-5) Release
+5) Update `changes.md` with template release doc
 
 
 ## Release Template
