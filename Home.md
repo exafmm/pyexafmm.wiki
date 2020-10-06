@@ -2,7 +2,7 @@ PyExaFMM is a Pythonic implementation of the Kernel Independent Fast Multipole M
 
 
 Maintainers List:
-* Srinath Kailasa, UCL, srinathkailasa@gmail.com
+* Srinath Kailasa (UCL) srinathkailasa@gmail.com
 
 
 References:
